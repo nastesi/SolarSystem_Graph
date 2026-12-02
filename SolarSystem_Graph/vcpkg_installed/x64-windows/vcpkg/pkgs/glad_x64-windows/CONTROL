@@ -1,0 +1,86 @@
+Package: glad
+Version: 0.1.36
+Depends: egl-registry, opengl-registry, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 753dac0badcef9abecb8cd18b0ab6d79afdf51ca5cb76b3a8f17152e9c55b81f
+Description: Multi-Language Vulkan/GL/GLES/EGL/GLX/WGL Loader-Generator based on the official specs.
+Default-Features: loader
+
+Package: glad
+Feature: gl-api-10
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 1.0.
+
+Package: glad
+Feature: gl-api-11
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 1.1.
+
+Package: glad
+Feature: gl-api-12
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 1.2.
+
+Package: glad
+Feature: gl-api-13
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 1.3.
+
+Package: glad
+Feature: gl-api-14
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 1.4.
+
+Package: glad
+Feature: gl-api-15
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 1.5.
+
+Package: glad
+Feature: gl-api-20
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 2.0.
+
+Package: glad
+Feature: gl-api-21
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 2.1.
+
+Package: glad
+Feature: gl-api-30
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 3.0.
+
+Package: glad
+Feature: gl-api-31
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 3.1.
+
+Package: glad
+Feature: gl-api-32
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 3.2.
+
+Package: glad
+Feature: gl-api-33
+Architecture: x64-windows
+Multi-Arch: same
+Description: Imports extensions from OpenGL API specification version 3.3.
+
+Package: glad
+Feature: loader
+Architecture: x64-windows
+Multi-Arch: same
+Description: Generate loader logic.

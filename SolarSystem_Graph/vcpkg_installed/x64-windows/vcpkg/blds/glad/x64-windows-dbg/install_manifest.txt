@@ -1,0 +1,7 @@
+C:/Users/Anastasia/source/repos/SolarSystem_Graph/SolarSystem_Graph/vcpkg_installed/x64-windows/vcpkg/pkgs/glad_x64-windows/debug/lib/glad.lib
+C:/Users/Anastasia/source/repos/SolarSystem_Graph/SolarSystem_Graph/vcpkg_installed/x64-windows/vcpkg/pkgs/glad_x64-windows/debug/include/glad/glad.h
+C:/Users/Anastasia/source/repos/SolarSystem_Graph/SolarSystem_Graph/vcpkg_installed/x64-windows/vcpkg/pkgs/glad_x64-windows/debug/include/KHR/khrplatform.h
+C:/Users/Anastasia/source/repos/SolarSystem_Graph/SolarSystem_Graph/vcpkg_installed/x64-windows/vcpkg/pkgs/glad_x64-windows/debug/lib/cmake/glad/gladConfig.cmake
+C:/Users/Anastasia/source/repos/SolarSystem_Graph/SolarSystem_Graph/vcpkg_installed/x64-windows/vcpkg/pkgs/glad_x64-windows/debug/lib/cmake/glad/gladConfigVersion.cmake
+C:/Users/Anastasia/source/repos/SolarSystem_Graph/SolarSystem_Graph/vcpkg_installed/x64-windows/vcpkg/pkgs/glad_x64-windows/debug/lib/cmake/glad/gladTargets.cmake
+C:/Users/Anastasia/source/repos/SolarSystem_Graph/SolarSystem_Graph/vcpkg_installed/x64-windows/vcpkg/pkgs/glad_x64-windows/debug/lib/cmake/glad/gladTargets-debug.cmake

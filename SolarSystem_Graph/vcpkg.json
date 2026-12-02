@@ -1,0 +1,16 @@
+{
+  "name": "solar-system-graph",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "glfw3",
+    {
+      "name": "glad",
+      "features": [
+        "gl-api-33"
+      ]
+    },
+    "glm",
+    "stb"
+  ],
+  "builtin-baseline": "ba33ef1a2fb3c6519e819cd767bb8fd1677f1323"
+}

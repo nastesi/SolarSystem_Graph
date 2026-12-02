@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SolarSystem_Graph/SolarSystem_Graph.vcxproj" Id="7614258d-d757-4b23-a870-c823b0335753" />
+</Solution>

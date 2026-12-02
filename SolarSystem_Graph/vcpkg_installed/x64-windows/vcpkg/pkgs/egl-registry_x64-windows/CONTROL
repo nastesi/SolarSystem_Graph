@@ -1,0 +1,6 @@
+Package: egl-registry
+Version: 2026-11-06
+Architecture: x64-windows
+Multi-Arch: same
+Abi: f04751a1e0a2ac93d49c2d09fae14600b09748e45257ddf8cd538d0c3b11c0c1
+Description: EGL API and Extension Registry

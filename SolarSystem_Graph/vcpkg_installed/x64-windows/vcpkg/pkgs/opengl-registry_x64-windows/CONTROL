@@ -1,0 +1,7 @@
+Package: opengl-registry
+Version: 2026-08-03
+Depends: egl-registry
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 71a87098516acb4285a2bad97e8beda8f0a0b5bbdbdf40e1ff1cb026447dfd8d
+Description: OpenGL, OpenGL ES, and OpenGL ES-SC API and Extension Registry

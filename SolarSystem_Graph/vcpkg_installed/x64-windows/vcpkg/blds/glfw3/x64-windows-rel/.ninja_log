@@ -1,0 +1,26 @@
+# ninja log v7
+131	1332	8176675746038992	src/CMakeFiles/glfw.dir/osmesa_context.c.obj	10545ba9276fd13c
+224	1403	8176675746970184	src/CMakeFiles/glfw.dir/win32_thread.c.obj	d7b1a5e83417a6ad
+62	1499	8176675745347433	src/CMakeFiles/glfw.dir/monitor.c.obj	debfc3e71e753879
+36	1534	8176675745087453	src/CMakeFiles/glfw.dir/init.c.obj	93504367f25ec058
+92	1566	8176675745648647	src/CMakeFiles/glfw.dir/vulkan.c.obj	d8c9d398154a6200
+210	1597	8176675746834939	src/CMakeFiles/glfw.dir/win32_time.c.obj	b01f155607ca348f
+198	1604	8176675746696415	src/CMakeFiles/glfw.dir/win32_module.c.obj	e3a9c2e3a2f82163
+171	1614	8176675746445751	src/CMakeFiles/glfw.dir/null_window.c.obj	4d985d6fe02384aa
+158	1622	8176675746300419	src/CMakeFiles/glfw.dir/null_monitor.c.obj	f00a30fe3ed56f36
+77	1630	8176675745497997	src/CMakeFiles/glfw.dir/platform.c.obj	24eb30cb21a70415
+184	1637	8176675746571086	src/CMakeFiles/glfw.dir/null_joystick.c.obj	a1a803367603f083
+105	1644	8176675745774283	src/CMakeFiles/glfw.dir/window.c.obj	15ce5c808bb51d0c
+145	1652	8176675746175107	src/CMakeFiles/glfw.dir/null_init.c.obj	4b21b0f2a6a253a2
+118	1661	8176675745908190	src/CMakeFiles/glfw.dir/egl_context.c.obj	5eeaf68c4f86f4ac
+49	1668	8176675745216925	src/CMakeFiles/glfw.dir/input.c.obj	b483822c769007fe
+237	1676	8176675747095541	src/CMakeFiles/glfw.dir/win32_init.c.obj	494f74dd2983e19c
+21	1683	8176675744942219	src/CMakeFiles/glfw.dir/context.c.obj	a7b38fbc7ccd13bd
+1567	1752	8176675760398063	src/CMakeFiles/glfw.dir/glfw.rc.res	2d2250caf4e28c80
+1347	2196	8176675758204133	src/CMakeFiles/glfw.dir/win32_joystick.c.obj	6a4e33370821308b
+1404	2227	8176675758771575	src/CMakeFiles/glfw.dir/win32_monitor.c.obj	ed7391ed37bcc763
+1535	2250	8176675760081901	src/CMakeFiles/glfw.dir/wgl_context.c.obj	ce6a249375f72d28
+1500	2334	8176675759735684	src/CMakeFiles/glfw.dir/win32_window.c.obj	7a0fc04496256df0
+2335	2708	8176675771426434	src/glfw3.dll	ffeb4af3e2ae70eb
+2335	2708	8176675771426434	src/glfw3dll.lib	ffeb4af3e2ae70eb
+2709	2968	8176675771818279	CMakeFiles/install.util	e2f5d4366170ae84

@@ -1,0 +1,8 @@
+# ninja log v7
+14	773	8176675634701646	include/glad/glad.h	3465cbb6b4741300
+14	773	8176675634701646	src/glad.c	3465cbb6b4741300
+14	773	8176675634701646	C:/Users/Anastasia/source/repos/SolarSystem_Graph/SolarSystem_Graph/vcpkg_installed/x64-windows/vcpkg/blds/glad/x64-windows-rel/include/glad/glad.h	3465cbb6b4741300
+14	773	8176675634701646	C:/Users/Anastasia/source/repos/SolarSystem_Graph/SolarSystem_Graph/vcpkg_installed/x64-windows/vcpkg/blds/glad/x64-windows-rel/src/glad.c	3465cbb6b4741300
+776	1377	8176675636120755	CMakeFiles/glad.dir/src/glad.c.obj	d3fbfe0ce2ac19ea
+1379	1475	8176675642141994	glad.lib	ac1437ed22b0d544
+1475	1669	8176675643111681	CMakeFiles/install.util	e3ad281844d49c30
